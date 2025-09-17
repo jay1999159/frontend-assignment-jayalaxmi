@@ -60,12 +60,13 @@ body {
     left: 0;
     right: 0;
     background: #ff6b6b;
-    padding: 1rem 0;
+   gap: 2rem;
+    padding: 5px 10px;
   }
 
   .nav-links.active {
     display: flex; /* show links on click */
-    align-items: center;
+    align-items: flex-start;
   }
 
   .menu-toggle {
@@ -216,7 +217,6 @@ body {
     left: 0;
     right: 0;
     background: #ff6b6b;
-    padding: 1rem 0;
   }
 
   .nav-links.active {
